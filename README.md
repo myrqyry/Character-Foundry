@@ -30,8 +30,7 @@ Run these from the repo root:
 
 ```bash
 pnpm install
-uv venv
-uv pip install -r requirements.txt
+uv sync
 ```
 
 ## Environment variables
